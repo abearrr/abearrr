@@ -11,7 +11,7 @@ Software Engineering student at Universidad Autonoma de Queretaro, currently in 
 
 ## Featured Projects
 
-### QuickPass Delivery
+### [QuickPass Delivery](https://github.com/abearrr/quickpass-delivery)
 Mobile application for delivery and access management using temporary QR codes.
 
 **Highlights:**
